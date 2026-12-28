@@ -1,2 +1,31 @@
 # Retropia-Themes
 Retropia official theme downloads
+
+In Retropia 3.5, open **Settings → Theme Hub → More → Online themes**. Choose a scene to preview it. Select **Download & use** to install it or **Update & use** if a newer version is available.
+
+If you changed the source, set **Change GitHub repository** to `Scotty-Retro/Retropia-Themes`.
+
+[Browse music](https://github.com/Scotty-Retro/Retropia-Music)
+
+## Volume 1
+
+This repository contains four theme ZIPs for Theme Hub in Retropia 3.3 and later. All four are included in the app and can be installed offline. Previews are the original backdrops. Retropia draws text, controls, effects and media on the device.
+
+| Theme | Frame | Music style |
+| --- | --- | --- |
+| [Rewind Video](themes/rewind.zip) · [Preview](previews/rewind.jpg) | Rental shop monitor | Neon Nights |
+| [Tokyo After Dark](themes/tokyo.zip) · [Preview](previews/tokyo.jpg) | Arcade cabinet | Insert Coin |
+| [Toybox Legends](themes/toybox.zip) · [Preview](previews/toybox.jpg) | Teal display television | Pixel Power |
+| [Saturday Morning](themes/saturday.zip) · [Preview](previews/saturday.jpg) | Woodgrain bedroom television | Retro Chill |
+
+Each pack contains one JPEG illustration, a silent 3.2-second H.264 title sequence and a UTF-8 properties file. The illustrations are original AI-generated scenes. Title animations are original vector motion graphics for Retropia. Music is selected from your local Music Hub library. No ROMs or gameplay recordings are distributed.
+
+## Use an individual pack
+
+In Retropia, open **Settings → Theme Hub → More → Import theme ZIP** and choose one ZIP inside the themes directory. Use **Import from drive or USB** on a TV box. A repository archive contains several themes and is unsuitable for direct import.
+
+## Catalogue layout
+
+Keep themes.json, previews/ and themes/ at the root of the public main branch. The Android app only requests the public index, the selected preview and the ZIP chosen for download. Each item uses a unique lower-case ID. Its preview image lives at previews/ID.jpg and the ZIP lives at themes/ID.zip. Retain IDs across updates and increase revision in theme.properties. Only publish material you are entitled to share.
+
+Use the catalogue.py validator under tools/ThemeHub in the Android Studio source archive when adding or revising packs. Upload updated images and ZIPs before changing the public index. In **Theme Hub → More → Change GitHub repository**, enter the public owner/repository and choose **Online themes**.

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "rewind",
+      "title": "Rewind Video",
+      "subtitle": "VHS rental store",
+      "revision": 1,
+      "venue": "rewind",
+      "music": "neon",
+      "accent": "#50edff",
+      "bytes": 1055249,
+      "sha256": "90674bfa776ba6f1b8a66e18e783a0f89ca3417b3548a004e51a014198f7c48e",
+      "preview": "492d8b79664182c6f90e52149cc22bd26e6e6ee847ea6d10dad9e00f3bde1cab"
+    },
+    {
+      "id": "tokyo",
+      "title": "Tokyo After Dark",
+      "subtitle": "Rainy arcade",
+      "revision": 1,
+      "venue": "tokyo",
+      "music": "arcade",
+      "accent": "#69ffed",
+      "bytes": 1742812,
+      "sha256": "a58e44ec0b843fca2db3a2583d5042fdc1d99f0f04c72cf5c1e40125015a5d6a",
+      "preview": "804e2668821490cb42291b3217a2f039cb511ddbb403f8a712b8812416e02415"
+    },
+    {
+      "id": "toybox",
+      "title": "Toybox Legends",
+      "subtitle": "Vintage toy shop",
+      "revision": 1,
+      "venue": "toybox",
+      "music": "pixel",
+      "accent": "#ffd468",
+      "bytes": 1465296,
+      "sha256": "6be1bb83fc1914751c9b1a763395d8544978f9fae02c21d4a079bbe85eb3aca4",
+      "preview": "235e8a99d31d59d7e0c071098e03564889757b1ca4bccdf4b75d31a1b8251758"
+    },
+    {
+      "id": "saturday",
+      "title": "Saturday Morning",
+      "subtitle": "1980s bedroom",
+      "revision": 1,
+      "venue": "saturday",
+      "music": "chill",
+      "accent": "#ffbf6a",
+      "bytes": 1258236,
+      "sha256": "f183a22df612d34a26bb9bf24f88d1449c406d8acdd49642c007eebdaa935721",
+      "preview": "b0c3925e9a595c4da077a9aedae781fe03110d02ab436c1c4c9a47a3b0f57d5c"
+    }
+  ]
+}
