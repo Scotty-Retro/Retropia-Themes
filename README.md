@@ -1,15 +1,28 @@
 # Retropia-Themes
 Retropia official theme downloads
 
-In Retropia 3.5, open **Settings → Theme Hub → More → Online themes**. Choose a scene to preview it. Select **Download & use** to install it or **Update & use** if a newer version is available.
+In Retropia 3.5 or later, open **Settings → Theme Hub → More → Online themes**. Choose a scene to preview it. Select **Download & use** to install it or **Update & use** if a newer version is available.
 
 If you changed the source, set **Change GitHub repository** to `Scotty-Retro/Retropia-Themes`.
 
 [Browse music](https://github.com/Scotty-Retro/Retropia-Music)
 
+## Volume 2
+
+Six downloadable scenes with individual startup animations. Choose **Online themes** to see all ten scenes, including these six. The gameplay screens use your existing videos. Try **Match theme** after refreshing Music Hub.
+
+| Theme | Setting | Music pack |
+| --- | --- | --- |
+| [Dragon's Lair](themes/dragons_lair.zip) · [Preview](previews/dragons_lair.jpg) | Molten cavern | Dragon’s Realm |
+| [Neon Tokyo](themes/neon_tokyo.zip) · [Preview](previews/neon_tokyo.jpg) | Rooftop arcade | Neon Nights |
+| [Arcade 1985](themes/arcade_1985.zip) · [Preview](previews/arcade_1985.jpg) | After-hours arcade | Insert Coin |
+| [Retro Toy Kingdom](themes/toy_kingdom.zip) · [Preview](previews/toy_kingdom.jpg) | Collector’s shelf | Pixel Power |
+| [Midnight Racing](themes/midnight_racing.zip) · [Preview](previews/midnight_racing.jpg) | Street racing garage | Midnight Run |
+| [Zombie Outbreak](themes/outbreak.zip) · [Preview](previews/outbreak.jpg) | Abandoned arcade | Trigger Happy |
+
 ## Volume 1
 
-This repository contains four theme ZIPs for Theme Hub in Retropia 3.3 and later. All four are included in the app and can be installed offline. Previews are the original backdrops. Retropia draws text, controls, effects and media on the device.
+The first volume contains four theme ZIPs for Theme Hub in Retropia 3.3 and later. All four are included in the app and can be installed offline. Previews are the original backdrops. Retropia draws text, controls, effects and media on the device.
 
 | Theme | Frame | Music style |
 | --- | --- | --- |

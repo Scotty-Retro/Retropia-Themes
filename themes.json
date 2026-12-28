@@ -48,6 +48,78 @@
       "bytes": 1258236,
       "sha256": "f183a22df612d34a26bb9bf24f88d1449c406d8acdd49642c007eebdaa935721",
       "preview": "b0c3925e9a595c4da077a9aedae781fe03110d02ab436c1c4c9a47a3b0f57d5c"
+    },
+    {
+      "id": "dragons_lair",
+      "title": "Dragon's Lair",
+      "subtitle": "Molten cavern",
+      "revision": 1,
+      "venue": "toybox",
+      "music": "dragon",
+      "accent": "#ffca56",
+      "bytes": 1371718,
+      "sha256": "a8a7317cdd14c819c0ccc3d8d94ed327e5b8ab9c1b4ea4916d2258b84d43605d",
+      "preview": "874fe5a1999cc0aba54642bf3ec6c7ef1ace5084fb6a989c4b59e8f220b941c0"
+    },
+    {
+      "id": "neon_tokyo",
+      "title": "Neon Tokyo",
+      "subtitle": "Rooftop arcade",
+      "revision": 1,
+      "venue": "tokyo",
+      "music": "neon",
+      "accent": "#60f6ff",
+      "bytes": 1550401,
+      "sha256": "7136701b76932b50ff5758bf6a165be12db76da44b3ffdc9a36554e58fa2424c",
+      "preview": "1d8c89fe05960e0493125e8ec88bf8e95efc810cd32c75ea8e8a9484f9d27588"
+    },
+    {
+      "id": "arcade_1985",
+      "title": "Arcade 1985",
+      "subtitle": "After-hours arcade",
+      "revision": 1,
+      "venue": "rewind",
+      "music": "arcade",
+      "accent": "#ffdb51",
+      "bytes": 1330430,
+      "sha256": "da1ca558e9514b49a39efd5fb474a47a20590550da83f2b8128daec52c7b8004",
+      "preview": "bd077db1603e3aa98f61ee3ae9dfb0d61b754bf74276beeea3d0920e0f3fa4dc"
+    },
+    {
+      "id": "toy_kingdom",
+      "title": "Retro Toy Kingdom",
+      "subtitle": "Collector’s shelf",
+      "revision": 1,
+      "venue": "toybox",
+      "music": "pixel",
+      "accent": "#ffd071",
+      "bytes": 1717249,
+      "sha256": "b3393ac891be9f2acc8df4699f14fe50d4b66e1a810f88f0418d2241032db3c0",
+      "preview": "e6379f4578fb225c691fd9c664363536010a82a467c4b086f18683cb48095b65"
+    },
+    {
+      "id": "midnight_racing",
+      "title": "Midnight Racing",
+      "subtitle": "Street racing garage",
+      "revision": 1,
+      "venue": "rewind",
+      "music": "drive",
+      "accent": "#4cfff2",
+      "bytes": 1274466,
+      "sha256": "e1b3f3139a5803a853782dd50d43e26bc51294d01c19a86b4950fe1540755bf0",
+      "preview": "db5ce88abf3511f1fc716179668276e91d50c094ae995e1b52bd4a7d13778fbf"
+    },
+    {
+      "id": "outbreak",
+      "title": "Zombie Outbreak",
+      "subtitle": "Abandoned arcade",
+      "revision": 1,
+      "venue": "tokyo",
+      "music": "action",
+      "accent": "#b3ff68",
+      "bytes": 1259057,
+      "sha256": "e98bdc1a9ab9bcebc1ebb81509c995cb6d99301a95ae7a01c57f35afd73725dc",
+      "preview": "f6c361832630a44b987981d375478f54c6a89520fd9d654d37692dd1c1c61125"
     }
   ]
 }
