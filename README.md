@@ -7,9 +7,33 @@ If you changed the source, set **Change GitHub repository** to `Scotty-Retro/Ret
 
 [Browse music](https://github.com/Scotty-Retro/Retropia-Music)
 
+## Volume 3 · Three new themes
+
+Each ZIP includes a matching startup film with audio, a background, a palette and 33 system logos. Select the recommended track separately in [Music Hub](https://github.com/Scotty-Retro/Retropia-Music). Match theme selects its music category.
+
+### [Moonpool](themes/moonpool_full.zip?raw=true)
+
+[![Lantern light and koi beneath a silver moon](previews/moonpool_full.jpg)](themes/moonpool_full.zip?raw=true)
+
+Lantern light and koi beneath a silver moon · Flow view · Retro Chill · [Lotus Current](https://github.com/Scotty-Retro/Retropia-Music/blob/main/tracks/lotus_current.ogg)
+
+### [Snowline Rally](themes/snowline_full.zip?raw=true)
+
+[![An alpine rally stage at the last light of day](previews/snowline_full.jpg)](themes/snowline_full.zip?raw=true)
+
+An alpine rally stage at the last light of day · Showcase view · Midnight Run · [Summit Stage](https://github.com/Scotty-Retro/Retropia-Music/blob/main/tracks/summit_stage.ogg)
+
+### [Starshift Disco](themes/starshift_full.zip?raw=true)
+
+[![A chrome dance floor above a ringed planet](previews/starshift_full.jpg)](themes/starshift_full.zip?raw=true)
+
+A chrome dance floor above a ringed planet · Cinema view · Insert Coin · [Satellite Strut](https://github.com/Scotty-Retro/Retropia-Music/blob/main/tracks/satellite_strut.ogg)
+
+Illustrations created with OpenAI Image Generation. Original animated sequences with sound from OpenAI Sound.
+
 ## Volume 2
 
-Six downloadable scenes with individual startup animations. Choose **Online themes** to see all ten scenes, including these six. The gameplay screens use your existing videos. Try **Match theme** after refreshing Music Hub.
+Six downloadable scenes with individual startup animations. Choose **Online themes** to see the full collection. The gameplay screens use your existing videos. Try **Match theme** after refreshing Music Hub.
 
 | Theme | Setting | Music pack |
 | --- | --- | --- |

@@ -120,6 +120,42 @@
       "bytes": 1259057,
       "sha256": "e98bdc1a9ab9bcebc1ebb81509c995cb6d99301a95ae7a01c57f35afd73725dc",
       "preview": "f6c361832630a44b987981d375478f54c6a89520fd9d654d37692dd1c1c61125"
+    },
+    {
+      "id": "moonpool_full",
+      "title": "Moonpool",
+      "subtitle": "Lantern light and koi beneath a silver moon",
+      "revision": 1,
+      "venue": "",
+      "music": "chill",
+      "accent": "#82FFF1",
+      "bytes": 7144833,
+      "sha256": "be91f0046e842c692564f6b27eaee3afce921cc40d620d5ac8b297d88ccd2617",
+      "preview": "29c4957276a5028806d6fb7cf709889a33084f07b776e89e21fd99b799808921"
+    },
+    {
+      "id": "snowline_full",
+      "title": "Snowline Rally",
+      "subtitle": "An alpine rally stage at the last light of day",
+      "revision": 1,
+      "venue": "",
+      "music": "drive",
+      "accent": "#91EBFF",
+      "bytes": 7117323,
+      "sha256": "1c39533f8b6478281bd42f868e68f0a97ef3b99db756313c90aa1a1600480426",
+      "preview": "7e2c7e2159aa216a42e95cf5e4dacc0e46567c8df4138b2221a144a984ed36c6"
+    },
+    {
+      "id": "starshift_full",
+      "title": "Starshift Disco",
+      "subtitle": "A chrome dance floor above a ringed planet",
+      "revision": 1,
+      "venue": "",
+      "music": "arcade",
+      "accent": "#FFE285",
+      "bytes": 7020743,
+      "sha256": "e8694cbe17601cf570956fe5ffb7fd7d2346f8e0332ae88c175ee9ecf3bf5988",
+      "preview": "02b697fe2257c90e8c3ef0fd35965b7bfa13e8a8b7c90faebb711807cf272943"
     }
   ]
 }
