@@ -7,6 +7,34 @@ If you changed the source, set **Change GitHub repository** to `Scotty-Retro/Ret
 
 [Browse music](https://github.com/Scotty-Retro/Retropia-Music)
 
+## Volume 4 · Chrome Circuit and friends
+
+Choose **Download & use** for a complete scene with a startup film, stereo audio, a background, a colour palette and 33 system logos. To use the new chrome rings on another background, open [Theme Studio assets](https://github.com/Scotty-Retro/Retropia-Assets).
+
+### [Chrome Circuit](themes/chrome_full.zip?raw=true)
+
+[![Chrome console badges in a neon arcade tunnel](previews/chrome_full.jpg)](themes/chrome_full.zip?raw=true)
+
+Chrome Console Rings · [See the badges](https://github.com/Scotty-Retro/Retropia-Assets/blob/main/previews/chrome-logos.jpg) · [Watch the intro](https://github.com/Scotty-Retro/Retropia-Startup-Videos/blob/main/videos/Retropia-Chrome.mp4?raw=true)
+
+### [Sundown Saloon](themes/sundown_full.zip?raw=true)
+
+[![A lightgun cabinet at sunset in a frontier saloon](previews/sundown_full.jpg)](themes/sundown_full.zip?raw=true)
+
+Sheriff Stars · [See the badges](https://github.com/Scotty-Retro/Retropia-Assets/blob/main/previews/sundown-logos.jpg) · [Watch the intro](https://github.com/Scotty-Retro/Retropia-Startup-Videos/blob/main/videos/Retropia-Sundown.mp4?raw=true)
+
+### [Cinder Keep](themes/cinderkeep_full.zip?raw=true)
+
+[![A dragon watches over lava falls and a cliffside keep](previews/cinderkeep_full.jpg)](themes/cinderkeep_full.zip?raw=true)
+
+Ember Crest · [See the badges](https://github.com/Scotty-Retro/Retropia-Assets/blob/main/previews/cinderkeep-logos.jpg) · [Watch the intro](https://github.com/Scotty-Retro/Retropia-Startup-Videos/blob/main/videos/Retropia-Cinder.mp4?raw=true)
+
+### [Midnight Trench](themes/trench_full.zip?raw=true)
+
+[![A luminous jellyfish and a submarine above a lost city](previews/trench_full.jpg)](themes/trench_full.zip?raw=true)
+
+Abyssal Tide · [See the badges](https://github.com/Scotty-Retro/Retropia-Assets/blob/main/previews/trench-logos.jpg) · [Watch the intro](https://github.com/Scotty-Retro/Retropia-Startup-Videos/blob/main/videos/Retropia-Trench.mp4?raw=true)
+
 ## Volume 3 · Three new themes
 
 Each ZIP includes a matching startup film with audio, a background, a palette and 33 system logos. Select the recommended track separately in [Music Hub](https://github.com/Scotty-Retro/Retropia-Music). Match theme selects its music category.

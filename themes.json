@@ -156,6 +156,54 @@
       "bytes": 7020743,
       "sha256": "e8694cbe17601cf570956fe5ffb7fd7d2346f8e0332ae88c175ee9ecf3bf5988",
       "preview": "02b697fe2257c90e8c3ef0fd35965b7bfa13e8a8b7c90faebb711807cf272943"
+    },
+    {
+      "id": "chrome_full",
+      "title": "Chrome Circuit",
+      "subtitle": "Chrome console badges in a neon arcade tunnel",
+      "revision": 1,
+      "venue": "",
+      "music": "arcade",
+      "accent": "#76F8FF",
+      "bytes": 5646804,
+      "sha256": "37cca8a8d07871db56943c4cf507e265e0709ba5778b5ac70f1352fb46cc2c3a",
+      "preview": "85f33ea50d82653d105365ee5b78d5ed8e7c8b8411b4285ecb3293c70007e50d"
+    },
+    {
+      "id": "sundown_full",
+      "title": "Sundown Saloon",
+      "subtitle": "A lightgun cabinet at sunset in a frontier saloon",
+      "revision": 1,
+      "venue": "",
+      "music": "action",
+      "accent": "#FFDE83",
+      "bytes": 5247539,
+      "sha256": "a01451c9ef4a3e0ec996d611df82ee299848da3ce8cf816029c78c4bf4996638",
+      "preview": "30f1d2b85d2082ed885b6496919f7188d5011183667237fa70db1ad9c0af54de"
+    },
+    {
+      "id": "cinderkeep_full",
+      "title": "Cinder Keep",
+      "subtitle": "A dragon watches over lava falls and a cliffside keep",
+      "revision": 1,
+      "venue": "",
+      "music": "dragon",
+      "accent": "#FFD477",
+      "bytes": 5132091,
+      "sha256": "99a0d250cde50c1d86c684a815c3e9183ed498fe37c04aa06a1590c66a238a02",
+      "preview": "6625564aab10b16b72eab4f114e21aa0ecf6ea0d2a988ab157d90dac9009d8b6"
+    },
+    {
+      "id": "trench_full",
+      "title": "Midnight Trench",
+      "subtitle": "A luminous jellyfish and a submarine above a lost city",
+      "revision": 1,
+      "venue": "",
+      "music": "chill",
+      "accent": "#72F9FF",
+      "bytes": 5244637,
+      "sha256": "79f42853d85eec1989fd0c0c072cdaa77dac8a107a7237eeb3bfbbfb16835634",
+      "preview": "92de60fc8b97ed770308506759e2629390fa83f5c0680982f2d585440d30d937"
     }
   ]
 }
