@@ -204,6 +204,42 @@
       "bytes": 5244637,
       "sha256": "79f42853d85eec1989fd0c0c072cdaa77dac8a107a7237eeb3bfbbfb16835634",
       "preview": "92de60fc8b97ed770308506759e2629390fa83f5c0680982f2d585440d30d937"
+    },
+    {
+      "id": "bloom_full",
+      "title": "Kitsune Bloom",
+      "subtitle": "A white fox and cherry blossom beneath a crimson moon",
+      "revision": 1,
+      "venue": "",
+      "music": "neon",
+      "accent": "#FF88B2",
+      "bytes": 4969105,
+      "sha256": "83e41da003f3a72ee7fde2b7e40789add496875eee425652401fe27d84ef87b4",
+      "preview": "75b779a6b584417d3e97ddcb0f8d06a6e2a60441feecfcdd33b790a864c731b2"
+    },
+    {
+      "id": "coil_full",
+      "title": "Clockwork Tilt",
+      "subtitle": "An emerald-eyed brass owl inside a pinball machine",
+      "revision": 1,
+      "venue": "",
+      "music": "arcade",
+      "accent": "#FFCD66",
+      "bytes": 4498404,
+      "sha256": "57fc1b6e74258d8732aabe94d423278db1e33b40da91cbebe83b77bce78b8a83",
+      "preview": "7e39bb86e2f9938c3f02691888e46d6124511a811bfc818dc802c8327306cdbd"
+    },
+    {
+      "id": "solar_full",
+      "title": "Solar Pursuit",
+      "subtitle": "A scarlet starfighter flies past a ringed planet",
+      "revision": 1,
+      "venue": "",
+      "music": "space",
+      "accent": "#65ECFF",
+      "bytes": 4652274,
+      "sha256": "9bb457e497bfb9fa43f2ef3a5ecbb9f719a52a31e10b117787197b3c86954bd8",
+      "preview": "ffde93ee86ec8f8e2b6f089b1bcf3dbc6286cac2d34d2c5a813a472a74c5bbcd"
     }
   ]
 }

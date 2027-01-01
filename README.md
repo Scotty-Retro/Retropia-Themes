@@ -7,6 +7,28 @@ If you changed the source, set **Change GitHub repository** to `Scotty-Retro/Ret
 
 [Browse music](https://github.com/Scotty-Retro/Retropia-Music)
 
+## Volume 5 · Neon Glass
+
+Each ZIP includes a startup film with sound, a background, a palette and 33 neon system logos. Select **Download & use**. For an animated menu as well, open [Neon Glass in Retropia Assets](https://github.com/Scotty-Retro/Retropia-Assets#volume-5--neon-glass) and choose a motion loop.
+
+### [Kitsune Bloom](themes/bloom_full.zip?raw=true)
+
+[![A white fox and cherry blossom beneath a crimson moon](previews/bloom_full.jpg)](themes/bloom_full.zip?raw=true)
+
+Neon Blossom · [See the badges](https://github.com/Scotty-Retro/Retropia-Assets/blob/main/previews/bloom-logos.jpg) · [Watch the intro](https://github.com/Scotty-Retro/Retropia-Startup-Videos/blob/main/videos/Retropia-Bloom.mp4?raw=true)
+
+### [Clockwork Tilt](themes/coil_full.zip?raw=true)
+
+[![An emerald-eyed brass owl inside a pinball machine](previews/coil_full.jpg)](themes/coil_full.zip?raw=true)
+
+Neon Deco · [See the badges](https://github.com/Scotty-Retro/Retropia-Assets/blob/main/previews/coil-logos.jpg) · [Watch the intro](https://github.com/Scotty-Retro/Retropia-Startup-Videos/blob/main/videos/Retropia-Coil.mp4?raw=true)
+
+### [Solar Pursuit](themes/solar_full.zip?raw=true)
+
+[![A scarlet starfighter flies past a ringed planet](previews/solar_full.jpg)](themes/solar_full.zip?raw=true)
+
+Neon Slipstream · [See the badges](https://github.com/Scotty-Retro/Retropia-Assets/blob/main/previews/solar-logos.jpg) · [Watch the intro](https://github.com/Scotty-Retro/Retropia-Startup-Videos/blob/main/videos/Retropia-Solar.mp4?raw=true)
+
 ## Volume 4 · Chrome Circuit and friends
 
 Choose **Download & use** for a complete scene with a startup film, stereo audio, a background, a colour palette and 33 system logos. To use the new chrome rings on another background, open [Theme Studio assets](https://github.com/Scotty-Retro/Retropia-Assets).
