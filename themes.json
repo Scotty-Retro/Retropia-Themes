@@ -240,6 +240,66 @@
       "bytes": 4652274,
       "sha256": "9bb457e497bfb9fa43f2ef3a5ecbb9f719a52a31e10b117787197b3c86954bd8",
       "preview": "ffde93ee86ec8f8e2b6f089b1bcf3dbc6286cac2d34d2c5a813a472a74c5bbcd"
+    },
+    {
+      "id": "volt_full",
+      "title": "Volt City",
+      "subtitle": "A jet-powered boxer takes on a towering tin robot",
+      "revision": 1,
+      "venue": "",
+      "music": "action",
+      "accent": "#FFDF42",
+      "bytes": 2695778,
+      "sha256": "f8895d5a608ae24c8d3bcfbc0c5b860014578035c8b75a822939baa7c6c612ea",
+      "preview": "f8d4734349cb16e9c7a2d917842ab471ca201d3a00fe7bcb9e742fa12798e43c"
+    },
+    {
+      "id": "noir_full",
+      "title": "Midnight Ink",
+      "subtitle": "A raincoat, a fast car and a pink moon over the city",
+      "revision": 1,
+      "venue": "",
+      "music": "chill",
+      "accent": "#FF83AE",
+      "bytes": 1920046,
+      "sha256": "4dbf1df7a99df60a43856187259e0ce19820dd1c0413f7f49dc4ddfd41e59038",
+      "preview": "03946fd196c817ad8d142551b425873b99794648474d58bc2e86747ef9808793"
+    },
+    {
+      "id": "kaiju_full",
+      "title": "Monster Frequency",
+      "subtitle": "A giant reptile faces a red mech across the skyline",
+      "revision": 1,
+      "venue": "",
+      "music": "arcade",
+      "accent": "#C7FF44",
+      "bytes": 2300346,
+      "sha256": "b623c752e03cd068fdb539ec4902a2364aa638bdbd3c6dd31ce5bbe404c19213",
+      "preview": "ee2389b9a1c667a9abd33f8fd5280ae650e52f2e7b3e862fc59abfd3b8aa7de4"
+    },
+    {
+      "id": "dust_full",
+      "title": "Dust Devils",
+      "subtitle": "A clockwork drifter meets the last train at dusk",
+      "revision": 1,
+      "venue": "",
+      "music": "drive",
+      "accent": "#FFCC6C",
+      "bytes": 1841665,
+      "sha256": "d98e5ff890391333b9b3c068c96351fd349a82b9299aa09097d974359e8812cd",
+      "preview": "e9c09ef893d4c685222f9d8f37dbf074652f83265aafe91c0cbfcd257ae00613"
+    },
+    {
+      "id": "gallery_full",
+      "title": "The Console Gallery",
+      "subtitle": "Blue-lit exhibits with brass nameplates for every system",
+      "revision": 1,
+      "venue": "",
+      "music": "chill",
+      "accent": "#FFE09A",
+      "bytes": 2720272,
+      "sha256": "aa3cf9d25ad5ff25e39e474ec707f903c112a96d712e41f0b5d7980546dff42f",
+      "preview": "14cd6ad80fa9a5e5b29fd69bc9dca9cd22024a3574dde91048b6ca8bc0e782d7"
     }
   ]
 }

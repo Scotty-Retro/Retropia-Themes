@@ -7,6 +7,40 @@ If you changed the source, set **Change GitHub repository** to `Scotty-Retro/Ret
 
 [Browse music](https://github.com/Scotty-Retro/Retropia-Music)
 
+## Volume 6 · Comic Collection and The Console Gallery
+
+Four comic worlds and a museum for your hardware. Each ZIP includes a 1920 × 1080 background, a colour palette and 33 matching system logos. Choose **Download & use** in Theme Hub or download a ZIP here and import it intact. For individual logos and optional Studio presets, visit [Retropia Assets](https://github.com/Scotty-Retro/Retropia-Assets).
+
+### [Volt City](themes/volt_full.zip?raw=true)
+
+[![A jet-powered boxer takes on a towering tin robot](previews/volt_full.jpg)](themes/volt_full.zip?raw=true)
+
+Comic Burst · [See all 33 logos](https://github.com/Scotty-Retro/Retropia-Assets/blob/main/previews/volt-logos.jpg)
+
+### [Midnight Ink](themes/noir_full.zip?raw=true)
+
+[![A raincoat, a fast car and a pink moon over the city](previews/noir_full.jpg)](themes/noir_full.zip?raw=true)
+
+Noir Marquee · [See all 33 logos](https://github.com/Scotty-Retro/Retropia-Assets/blob/main/previews/noir-logos.jpg)
+
+### [Monster Frequency](themes/kaiju_full.zip?raw=true)
+
+[![A giant reptile faces a red mech across the skyline](previews/kaiju_full.jpg)](themes/kaiju_full.zip?raw=true)
+
+Kaiju Slash · [See all 33 logos](https://github.com/Scotty-Retro/Retropia-Assets/blob/main/previews/kaiju-logos.jpg)
+
+### [Dust Devils](themes/dust_full.zip?raw=true)
+
+[![A clockwork drifter meets the last train at dusk](previews/dust_full.jpg)](themes/dust_full.zip?raw=true)
+
+Frontier Press · [See all 33 logos](https://github.com/Scotty-Retro/Retropia-Assets/blob/main/previews/dust-logos.jpg)
+
+### [The Console Gallery](themes/gallery_full.zip?raw=true)
+
+[![Blue-lit exhibits with brass nameplates for every system](previews/gallery_full.jpg)](themes/gallery_full.zip?raw=true)
+
+Glass Display Cases · [See all 33 logos](https://github.com/Scotty-Retro/Retropia-Assets/blob/main/previews/gallery-logos.jpg)
+
 ## Volume 5 · Neon Glass
 
 Each ZIP includes a startup film with sound, a background, a palette and 33 neon system logos. Select **Download & use**. For an animated menu as well, open [Neon Glass in Retropia Assets](https://github.com/Scotty-Retro/Retropia-Assets#volume-5--neon-glass) and choose a motion loop.
