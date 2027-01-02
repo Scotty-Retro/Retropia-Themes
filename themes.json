@@ -300,6 +300,54 @@
       "bytes": 2720272,
       "sha256": "aa3cf9d25ad5ff25e39e474ec707f903c112a96d712e41f0b5d7980546dff42f",
       "preview": "14cd6ad80fa9a5e5b29fd69bc9dca9cd22024a3574dde91048b6ca8bc0e782d7"
+    },
+    {
+      "id": "livewire_full",
+      "title": "Live Wire",
+      "subtitle": "33 neon signs on midnight brick. Flicker from 14.13.",
+      "revision": 1,
+      "venue": "",
+      "music": "",
+      "accent": "#46E9FF",
+      "bytes": 3164743,
+      "sha256": "66d7f802f7435ac4b2a20286427fc9b8cc526a985fd397f2dc2dea101c2ebe42",
+      "preview": "b3fdf1d92d7766d8151a165d3c432625f917c458bc3a1ea113df01a26f24886e"
+    },
+    {
+      "id": "ricochet_full",
+      "title": "Ricochet Pier",
+      "subtitle": "Tin ducks and bullseyes at a seaside shooting gallery",
+      "revision": 1,
+      "venue": "",
+      "music": "",
+      "accent": "#FFDA65",
+      "bytes": 2208038,
+      "sha256": "e206c34e6d1e954e5c4cd611dd4451046eaa09748f7df0f1d031bc1230463675",
+      "preview": "b4a7309c6a9569a74e49c08376bb85c67fd4492b7ad5f9cc9853372fd29a2aaf"
+    },
+    {
+      "id": "breach_full",
+      "title": "Containment Shift",
+      "subtitle": "An orchid mantis breaks loose in a deep-space lab",
+      "revision": 1,
+      "venue": "",
+      "music": "",
+      "accent": "#C6FF47",
+      "bytes": 2053157,
+      "sha256": "a4cdd98a7b7af2bceced7798532706b6c049c7549d958fb539f937608b3d6cfb",
+      "preview": "24466bf5e1590ae4f5e73b31e479121bdfd99be2688ee10aa20d4aba9ca03353"
+    },
+    {
+      "id": "deadeye_full",
+      "title": "High Noon Circuit",
+      "subtitle": "Two robot gunslingers face off in the painted desert",
+      "revision": 1,
+      "venue": "",
+      "music": "",
+      "accent": "#FFCB78",
+      "bytes": 2532861,
+      "sha256": "0831e3cb77ea100fa05c39d097a20ba4e67fbcf6369fdb144f117c9fa4295e1b",
+      "preview": "02ce2c1cd0ca3ed5e5b951d3bdfc7ce234597c2e6d820d27a8e5edb331e161c8"
     }
   ]
 }

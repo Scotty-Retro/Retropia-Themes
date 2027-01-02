@@ -7,6 +7,28 @@ If you changed the source, set **Change GitHub repository** to `Scotty-Retro/Ret
 
 [Browse music](https://github.com/Scotty-Retro/Retropia-Music)
 
+## Volume 7 · Lightgun arcades and Live Wire
+
+Choose a scene in **Theme Hub → More → Online themes** or download one of the ZIPs below and import it intact. Each pack includes a widescreen background and 33 matching system marks. The lightgun scenes work with any collection and leave controller settings alone.
+
+**Live Wire** changes the neon sign with each system. Use Preview 14.13 or later with **Neon motion** on for the flicker. Choose the Console wheel system view for the largest sign. Earlier compatible builds show steady lights.
+
+### [Live Wire](themes/livewire_full.zip?raw=true)
+
+[![33 neon signs on midnight brick. Flicker from 14.13.](previews/livewire_full.jpg)](themes/livewire_full.zip?raw=true)
+
+### [Ricochet Pier](themes/ricochet_full.zip?raw=true)
+
+[![Tin ducks and bullseyes at a seaside shooting gallery](previews/ricochet_full.jpg)](themes/ricochet_full.zip?raw=true)
+
+### [Containment Shift](themes/breach_full.zip?raw=true)
+
+[![An orchid mantis breaks loose in a deep-space lab](previews/breach_full.jpg)](themes/breach_full.zip?raw=true)
+
+### [High Noon Circuit](themes/deadeye_full.zip?raw=true)
+
+[![Two robot gunslingers face off in the painted desert](previews/deadeye_full.jpg)](themes/deadeye_full.zip?raw=true)
+
 ## Volume 6 · Comic Collection and The Console Gallery
 
 Four comic worlds and a museum for your hardware. Each ZIP includes a 1920 × 1080 background, a colour palette and 33 matching system logos. Choose **Download & use** in Theme Hub or download a ZIP here and import it intact. For individual logos and optional Studio presets, visit [Retropia Assets](https://github.com/Scotty-Retro/Retropia-Assets).
